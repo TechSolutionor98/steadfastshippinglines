@@ -271,10 +271,14 @@ export default function Footer() {
                 <span className="mb-1.5 flex items-center gap-1.5 font-montserrat text-[10px] font-extrabold uppercase tracking-[0.18em] text-white">
                   <Phone className="h-3 w-3 text-[#C59B24]" /> Phones
                 </span>
-                <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 font-semibold">
-                  <a href="tel:+923127777952" className="text-white transition-colors hover:text-[#E2C876]">+92 312 7777952</a>
-                  <span className="text-white/50">/</span>
-                  <a href="tel:+923127777951" className="text-white transition-colors hover:text-[#E2C876]">+92 312 7777951</a>
+                <div className="flex flex-col gap-y-1 font-semibold">
+                  <a href="tel:+92415481816" className="text-white transition-colors hover:text-[#E2C876]"><span className="mr-1 text-[10px] font-normal uppercase tracking-wider text-white/60">Ph</span>041 5481816</a>
+                  <span className="flex flex-wrap items-center gap-x-1.5">
+                    <span className="text-[10px] font-normal uppercase tracking-wider text-white/60">Contact</span>
+                    <a href="tel:+923127777952" className="text-white transition-colors hover:text-[#E2C876]">+92 312 7777952</a>
+                    <span className="text-white/50">/</span>
+                    <a href="tel:+923127777951" className="text-white transition-colors hover:text-[#E2C876]">+92 312 7777951</a>
+                  </span>
                 </div>
               </div>
 
@@ -294,7 +298,7 @@ export default function Footer() {
                   <MapPin className="h-3 w-3 text-[#C59B24]" /> Head Office — Faisalabad
                 </span>
                 <p className="text-[11px] leading-relaxed text-white">
-                  P-3067, Office No. 01, 1st Floor, Razzaq Center, Behind Kia Motors, West Canal Road, Faisalabad, Pakistan.
+                  Office # 1, 1st Floor, Mian Usman Plaza, Zeeshan Park, West Canal Road, Faisalabad, Pakistan.
                 </p>
               </div>
               <div>
